@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>Voss Lyrics Class</title>
+<meta name="claude:search" content="Sales page for Voss Lyrics Class, a short online course on making lyric videos with InShot and TikTok. A phone preview plays animated lyric lines over an editing timeline, the lessons read like a track list, and there is a one-time launch price with a join button.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Comic+Neue:wght@700&family=Cormorant+Garamond:wght@500;700&family=Pacifico&family=Bangers&family=Permanent+Marker&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@400;600&display=swap">
+<style>
+/* layout: phone editor preview as hero, lessons as a track list, ticket for price */
+:root{--bg:#0b0b0b;--card:#161616;--fg:#f5f5f5;--mute:#a3a3a3;--pink:#f5f5f5;--sun:#f5f5f5;--aqua:#f5f5f5;--line:#2c2c2c;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif}
+main{max-width:480px;margin:0 auto;padding-block:24px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));text-align:center}
+h1,h2,.price{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1;text-wrap:balance}
+h1{font-size:2.4rem;margin:0}h1 em{display:block;font:700 3.6rem/1 Caveat,cursive;color:var(--sun);transform:rotate(-3deg)}
+h2{font-size:1.5rem;margin:40px 0 12px}p{margin:12px 0}.mute{color:var(--mute)}
+.apps{display:flex;gap:10px;justify-content:center;margin:16px 0}
+.apps span{border:2px solid var(--aqua);border-radius:99px;padding:4px 18px;font-weight:600}.apps span+span{border-color:var(--pink)}
+.phone{width:250px;max-width:100%;margin:8px auto;border:8px solid #05030b;border-radius:36px;overflow:hidden;background:linear-gradient(160deg,#5b2a86,#1b1650 60%,#0b3b4a)}
+.screen{position:relative;height:300px}
+.screen p{position:absolute;inset:0;margin:0;display:grid;place-content:center;padding:16px;font:700 2.6rem/1.05 Caveat,cursive;opacity:0;animation:verse 9s infinite}
+.screen p:nth-child(1){opacity:1}
+.screen p:nth-child(2){animation-delay:3s;color:var(--sun)}.screen p:nth-child(3){animation-delay:6s;color:var(--aqua)}
+@keyframes verse{0%{opacity:0;transform:translateY(24px) scale(.9)}6%,29%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-24px)}}
+.eq{display:flex;gap:4px;align-items:flex-end;justify-content:center;height:44px;padding:0 12px}
+.eq i{flex:1;background:var(--pink);border-radius:3px;height:30%;animation:beat .9s ease-in-out infinite alternate}
+.eq i:nth-child(3n){animation-delay:.3s;background:var(--sun)}.eq i:nth-child(3n+1){animation-delay:.55s;background:var(--aqua)}
+@keyframes beat{to{height:100%}}
+.track{display:flex;gap:4px;padding:10px;background:#05030b;font-size:.7rem;font-weight:600;color:#120d24}
+.track b{flex:1;border-radius:4px;background:var(--sun)}.track b+b{background:var(--aqua)}.track b+b+b{background:var(--pink)}
+ol{list-style:none;margin:0;padding:0;text-align:left;counter-reset:t}
+li{counter-increment:t;display:flex;align-items:center;gap:14px;background:var(--card);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+li::before{content:counter(t);flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-content:center;font-weight:600;background:var(--line);color:var(--sun)}
+.pay{margin-top:40px;background:var(--card);border:2px dashed var(--sun);border-radius:20px;padding:24px}
+.price{font-size:3.2rem;color:var(--sun)}
+button{width:100%;border:0;border-radius:99px;padding:16px;background:var(--pink);color:#120d24;font:600 1.1rem Inter,system-ui,sans-serif;cursor:pointer}
+button:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+.who{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:20px;text-align:left}
+.who p{margin:0;font-weight:600}.who strong{font:700 2.6rem/1.1 Caveat,cursive;color:var(--aqua)}
+.disc{flex:none;width:76px;height:76px;border-radius:50%;background:radial-gradient(circle,#120d24 4px,var(--sun) 5px 14px,transparent 15px),conic-gradient(#000,#443a66,#000,#000,#443a66,#000);animation:spin 3s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.who strong.flex{display:inline-grid;vertical-align:middle;text-align:center;white-space:nowrap}
+.flex span{grid-area:1/1;opacity:0;animation:swap 6s step-end infinite}
+.flex span:nth-child(1){opacity:1}
+.flex span:nth-child(2){font:400 2.1rem/1.3 Pacifico,cursive;color:var(--pink);animation-delay:1.5s}
+.flex span:nth-child(3){font:400 2.6rem/1.2 Bangers,system-ui;letter-spacing:.04em;color:var(--sun);animation-delay:3s}
+.flex span:nth-child(4){font:400 2.1rem/1.3 'Permanent Marker',cursive;color:#b58cff;animation-delay:4.5s}
+@keyframes swap{0%{opacity:1}25%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.flex span{animation:none}}
+.note{position:fixed;bottom:-40px;font-size:1.6rem;color:var(--pink);opacity:.5;pointer-events:none;animation:float 9s linear infinite}
+@keyframes float{to{transform:translateY(-110vh) rotate(40deg)}}
+@media (prefers-reduced-motion:reduce){.screen p,.eq i,.disc{animation:none}.note{display:none}}
+
+h1,h2,.price,.screen p{font-family:'Cormorant Garamond',Georgia,serif}
+h1 em{font:500 italic 2.8rem/1.1 'Cormorant Garamond',Georgia,serif;transform:none}
+h2{margin-top:56px;font-size:2rem}
+.phone{width:280px;border:1px solid #444;border-radius:24px;background:radial-gradient(circle at 50% 20%,#3a3a3a,#0e0e0e 70%)}
+.screen p,.screen p:nth-child(n){color:#fff}
+.track b,.track b+b,.track b+b+b{background:#e5e5e5}
+.eq i,.eq i:nth-child(n){background:#8a8a8a}
+li{background:none;border-bottom:1px solid var(--line);border-radius:0;padding:14px 0;margin:0}
+.pay{border:1px solid #555;margin-top:56px}
+.note{color:#777!important}
+.flex span:nth-child(1){color:#4de3d2}.flex span:nth-child(2){color:#ff5c8a}.flex span:nth-child(3){color:#ffd23f}
+.screen{display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;color:#fff}
+.ttl{font:500 1.9rem/1.2 'Cormorant Garamond',Georgia,serif;white-space:nowrap}
+.ttl small{display:block;font-size:.95rem;text-align:right;border-top:2px solid #fff;margin-left:45%}
+.ln{font:700 1.35rem/1.45 'Comic Neue','Comic Sans MS',cursive;white-space:nowrap}
+.ln.back{font-size:1.1rem}
+.screen span{display:inline-block;white-space:pre}
+</style>
+</head>
+<body>
+<span class="note" style="left:6%" aria-hidden="true">♪</span><span class="note" style="right:8%;animation-delay:3s;color:var(--sun)" aria-hidden="true">♫</span><span class="note" style="left:80%;animation-delay:6s;color:var(--aqua)" aria-hidden="true">♬</span>
+<main>
+<p style="margin:0 0 18px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;color:var(--sun)">Voss Lyrics Class</p>
+<div class="who"><div class="disc" aria-hidden="true"></div><p>I am <strong class="flex" aria-label="Don Flex"><span>Don Flex</span><span aria-hidden="true">Don Flex</span><span aria-hidden="true">Don Flex</span><span aria-hidden="true">Don Flex</span></strong> 😎<br>I make lyrics move.</p></div>
+<div class="phone" aria-label="Preview of animated lyrics">
+<div class="screen" id="scr"><div class="ttl">Voss Lyrics Class<small>Don Flex</small></div></div>
+<div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="track" aria-hidden="true"><b>song</b><b>words</b><b>effect</b></div>
+</div>
+<h1>Turn your song into <em>moving words ♪</em></h1>
+<div class="apps"><span>InShot</span><span>TikTok</span></div>
+<p class="mute">I'll show you how I do it on my own screen, in short lessons of about 5 minutes. Pause and continue the next day.</p>
+
+<a href="https://www.tiktok.com/@donflex18" target="_blank" rel="noopener" style="display:block;border:2px solid var(--aqua);border-radius:99px;padding:14px;margin-top:20px;color:var(--fg);font-weight:600;text-decoration:none">▶ See my work on TikTok</a>
+<p class="mute">@donflex18 · 73.6K followers · 645.7K likes</p>
+
+<h2>The track list 🎧</h2>
+<ol>
+<li>Start a project and add your song</li>
+<li>Pick a moving background</li>
+<li>Add the lyrics</li>
+<li>Time the words to the beat</li>
+<li>Fonts, colours and effects</li>
+<li>Export and post</li>
+</ol>
+<p class="mute">Lessons 1 to 6 use InShot. Bonus: adding lyrics in TikTok.</p>
+
+<h2>Rules ✍🏾</h2>
+<ol>
+<li>It’s not for the lazy.</li>
+<li>Listen to the songs word for word to the end.</li>
+<li>Study every line, movement and position with your eyes.</li>
+<li>It’s not for the lazy.</li>
+<li>Book and pen or pencil, or phone notepad needed.</li>
+<li>Accept every failure to make it happen when you mess up.</li>
+<li>Don’t see yourself as the best. Someone else is ahead of you, so focus and do it better.</li>
+<li>Use glasses to support your eyesight.</li>
+<li>Thumbs do the whole work. If you have nothing to do, build it up. If you’re busy, go step by step to the top.</li>
+<li>Not for the lazy.</li>
+</ol>
+
+<div class="pay">
+<div class="price">GH₵50</div>
+<p>Launch price. Pay once, get one month of access, with help from me on WhatsApp.</p>
+<p class="mute">Mobile Money or card. Outside Ghana, pay by card and your bank converts from cedis.</p>
+<button id="join">Join the class</button>
+<p id="note" class="mute" role="status"></p>
+</div>
+</main>
+<script>
+const PAY_LINK = "join.html";
+document.getElementById('join').onclick = () => {
+  if (PAY_LINK) location.href = PAY_LINK;
+  else document.getElementById('note').textContent = "Joining isn't open yet. Check back soon.";
+};
+</script>
+<script>
+(() => {
+  const scr = document.getElementById('scr');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !scr.animate) return;
+  const home = scr.innerHTML, wait = ms => new Promise(r => setTimeout(r, ms));
+  const split = el => [...el.childNodes].flatMap(n => {
+    if (n.nodeType !== 3) return split(n);
+    const spans = [...n.textContent].map(c => { const x = document.createElement('span'); x.textContent = c; return x; });
+    n.replaceWith(...spans); return spans;
+  });
+  const line = (text, cls) => { const d = document.createElement('div'); d.className = 'ln ' + (cls || ''); d.textContent = text; scr.append(d); return d; };
+  const type = async el => { const l = split(el); l.forEach(x => x.style.opacity = 0);
+    for (const x of l) { x.style.opacity = 1; x.animate([{transform:'scale(.3)'},{transform:'none'}], 160); await wait(70); } };
+  const erase = async () => { const all = [...scr.querySelectorAll('.ln span')].reverse();
+    for (const x of all) { x.style.visibility = 'hidden'; await wait(22); } };
+  async function play() {
+    for (;;) {
+      scr.innerHTML = home; await wait(2200);
+      // letters break apart and fly off
+      split(scr).reverse().forEach((x, i) => x.animate(
+        [{transform:'none', opacity:1}, {transform:`translate(${Math.random()*160-80}px,${Math.random()*220-60}px) rotate(${Math.random()*360-180}deg)`, opacity:0}],
+        {duration:900, delay:i*35, fill:'forwards', easing:'ease-in'}));
+      await wait(2200); scr.innerHTML = '';
+      // typed letter by letter
+      await type(line('Every word I write,')); await wait(250);
+      await type(line('finds its beat')); await wait(1200); await erase(); scr.innerHTML = '';
+      // wide spaced line that closes in
+      line('( watch closely )', 'back').animate([{letterSpacing:'.6em', transform:'scale(.6)', opacity:0}, {letterSpacing:'0em', transform:'none', opacity:1}], {duration:900, easing:'ease-out', fill:'both'});
+      await wait(1900); scr.innerHTML = '';
+      // blur zoom in, then swipe away
+      const a = line('now it is your turn!');
+      a.animate([{filter:'blur(8px)', transform:'scale(.5) skewX(-20deg)', opacity:0}, {filter:'blur(0)', transform:'none', opacity:1}], {duration:550, easing:'ease-out'});
+      await wait(1000);
+      const b = line('(join the class)', 'back'); await type(b); await wait(900);
+      b.animate([{transform:'none', filter:'blur(0)', opacity:1}, {transform:'translateX(-260px) scaleX(2)', filter:'blur(6px)', opacity:0}], {duration:450, fill:'forwards'});
+      await wait(600);
+      a.animate([{opacity:1}, {filter:'blur(8px)', opacity:0}], {duration:300, fill:'forwards'});
+      await wait(350);
+    }
+  }
+  play();
+})();
+</script>
+
+</body>
+</html>
